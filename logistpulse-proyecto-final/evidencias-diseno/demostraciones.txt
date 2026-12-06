@@ -1,0 +1,30 @@
+DEMOSTRACIONES - PROYECTO FINAL DE DISENO DE SISTEMAS
+
+1. STRATEGY
+
+priority_first: ['FAR-HI', 'MID', 'NEAR-LO']
+closest_first: ['NEAR-LO', 'MID', 'FAR-HI']
+value_density: ['NEAR-LO', 'MID', 'FAR-HI']
+
+Resultado: se puede cambiar la estrategia sin modificar el agente.
+
+2. OBSERVER
+
+Notificacion recibida: {'kind': 'proposal_created'}
+Errores registrados: 1
+El sistema continua funcionando
+
+Resultado: el fallo intencional de un observador no impide
+que otro reciba el evento.
+
+3. FLUJO PLANIFICACION Y APROBACION
+
+Robot: AMR-01
+Pedidos: 5
+Estrategia: closest_first
+Algoritmo: brute_force (optimo)
+Costo: 42/80 unidades de presupuesto
+Estado final: EXECUTED
+
+Resultado: el flujo local de planificacion y aprobacion
+funciona correctamente con datos de ejemplo.

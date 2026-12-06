@@ -1,0 +1,25 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.2, pytest-9.2.0, pluggy-1.7.0 -- /home/codespace/.python/current/bin/python3
+cachedir: .pytest_cache
+rootdir: /workspaces/ProyectoFinalTeoria/logistpulse-proyecto-final/deberes/diseno-sistemas
+configfile: pytest.ini
+testpaths: tests
+plugins: platformdirs-4.14.0, anyio-4.15.1
+collecting ... collected 14 items
+
+tests/test_patterns.py::test_strategies_order_candidates_differently PASSED [  7%]
+tests/test_patterns.py::test_strategy_changes_the_outcome_when_battery_is_scarce PASSED [ 14%]
+tests/test_patterns.py::test_unknown_strategy_is_explicit PASSED         [ 21%]
+tests/test_patterns.py::test_observers_get_events_and_a_broken_one_does_not_break_the_agent PASSED [ 28%]
+tests/test_patterns.py::test_observable_audit_is_an_audit_and_publishes PASSED [ 35%]
+tests/test_patterns.py::test_template_fixes_the_skeleton_and_subclasses_fill_steps PASSED [ 42%]
+tests/test_patterns.py::test_template_method_is_abstract PASSED          [ 50%]
+tests/test_patterns.py::test_retry_only_transient_and_stops_at_limit PASSED [ 57%]
+tests/test_patterns.py::test_audited_actuator_records_failures PASSED    [ 64%]
+tests/test_patterns.py::test_lab_order_adapter PASSED                    [ 71%]
+tests/test_patterns.py::test_llm_adapter_translates_both_directions PASSED [ 78%]
+tests/test_patterns.py::test_full_flow_wires_every_pattern PASSED        [ 85%]
+tests/test_patterns.py::test_commands_record_failures_and_reject_is_not_undoable PASSED [ 92%]
+tests/test_patterns.py::test_plan_command_can_be_withdrawn_while_pending_only PASSED [100%]
+
+============================== 14 passed in 0.11s ==============================

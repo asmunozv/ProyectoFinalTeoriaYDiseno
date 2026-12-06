@@ -1,0 +1,2 @@
+python3 contracts/tools/validate_contracts.py
+contratos OK
